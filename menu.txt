@@ -1,0 +1,11 @@
+id,Tipo,Titolo
+1,Primo,Spaghetti all'arrabbiata
+2,Primo,Minestrone
+3,Secondo,Bistecco alla fiorentina
+4,Secondo,Agnello al forno
+5,Secondo,Ali di pollo alla diavola
+6,Caffe,Normale
+7,Caffe,Macchiato
+8,Caffe,Decaffeinato
+9,Caffe,Ginseng
+10,Dolce,Dolcetto tipico
