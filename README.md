@@ -1,21 +1,19 @@
 # Servizio_Mensa_OasidelGolfo
 Si intende simulare il funzionamento di una mensa studentesca/aziendale. A tal fine sono presenti i seguenti processi e risorse: cassa di pagamento, stazioni di distribuzione cibo, tavoli, bancone del caff`e, cassiere, operatori e responsabile mensa, studente/utente
 
-Da terminale di un sistema UNIX, aprire il folder con tutti i file del progetto ( 'esempio: cd /path_where_file_was_downloaded/School_canteen)
+Da terminale di un sistema UNIX, aprire il folder con tutti i file del progetto ( 'esempio: `cd /path_where_file_was_downloaded/School_canteen`)
 
   ## Istruzioni di build
 Per costruire il progetto, usare il comando `make`
 Usare questo comando se si cambiano i file sorgene .c oppure .h
 
----
-
 ## Istruzioni per lanciare l'eseguibile
-./responsabile
-
----
+`./responsabile`
 
 ### Istruzioni per eliminare i file oggetto
-make clean
+`make clean`
+
+---
 
 #### Parametri dei file config
 
